@@ -18,3 +18,12 @@ Perintah Git yang paling sering dipakai, dalam bahasa Indonesia.
 | `git commit -m "pesan"` | Menyimpan perubahan yang dipilih |
 | `git push` | Mengirim commit ke GitHub |
 | `git pull` | Mengambil perubahan terbaru dari GitHub |
+
+## Membatalkan
+
+| Perintah | Kegunaan |
+|---|---|
+| `git restore <berkas>` | Membuang perubahan yang belum di-commit (tidak bisa dikembalikan) |
+| `git restore --staged <berkas>` | Mengeluarkan berkas dari commit berikutnya tanpa membuang isinya |
+| `git commit --amend` | Memperbaiki commit terakhir yang belum di-push |
+| `git revert <commit>` | Membuat commit baru yang membatalkan commit lama; aman untuk yang sudah di-push |
